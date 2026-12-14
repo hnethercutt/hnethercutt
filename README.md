@@ -1,4 +1,4 @@
-![github-header-image(2)](https://github.com/user-attachments/assets/9a40be58-5b9b-4a47-bcbd-d492d510ab1e)
+<img width="2550" height="690" alt="github-header-banner" src="https://github.com/user-attachments/assets/dc85dfe4-daf5-4c31-8f66-30d30c89105d" />
 
 ## Hello World! 😸 I'm Hannah
 I recently graduated from East Carolina University with my BS in Computer Science! I am also a Full Stack Developer Intern at NCTI.
