@@ -2,7 +2,7 @@
 
 ## Hello World! 😸 I'm Hannah
 I recently graduated from East Carolina University with my BS in Computer Science! I am also a Full Stack Developer Intern at NCTI.
-I love to learn new things and want to get experience with as many technologies as I can.
+I have a passion for full stack development, I love to learn new things and want to get experience with as many technologies as I can.
 
 
 **I currently have experience with:** <br /> <br />
